@@ -124,6 +124,9 @@ on early-boot
     chmod 0664 /mnt/vendor/persist/sensors/sensors_settings
 
 on boot
+    chmod 0444 /sys/class/power_supply/usb/real_type
+    chmod 0444 /sys/class/power_supply/usb/type
+    chmod 0444 /sys/class/power_supply/usb/pd_active
     chown bluetooth bluetooth /sys/module/bluetooth_power/parameters/power
     chown bluetooth net_bt /sys/class/rfkill/rfkill0/type
     chown bluetooth net_bt /sys/class/rfkill/rfkill0/state
